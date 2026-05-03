@@ -1,0 +1,9 @@
+requests>=2.31.0
+python-dotenv>=1.0.0
+beautifulsoup4>=4.12.0
+
+# 本番版（紹介文をClaude APIで生成する場合）に必要
+# anthropic>=0.40.0
+
+# 本番版（価格.com・楽天ROOMスクレイピング）に必要
+# playwright>=1.40.0
